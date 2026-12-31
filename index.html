@@ -17,7 +17,7 @@
 <header class="top">
   <a class="brand" href="#">VPN Reseller <span>Store KSA</span></a>
   <div class="top-actions">
-    <select class="pill" id="currency" aria-label="Currency"><option value="SAR">SAR ﷼</option><option value="BDT">BDT ৳</option></select>
+    <select class="pill" id="currency" aria-label="মুদ্রা নির্বাচন"><option value="BDT" selected>বাংলা টাকা (৳ BDT)</option><option value="SAR">সৌদি রিয়াল (﷼ SAR)</option></select>
     <button class="pill" id="cartOpen">🛒 Cart (<span id="cartCount">0</span>)</button>
     <a class="pill" href="https://wa.me/8801731540460" target="_blank" rel="noopener">WhatsApp Us</a>
   </div>
@@ -85,7 +85,7 @@ const products=imageNames.map((image,i)=>{
 });
 const packs=[50,100,150,250,500];let cart=[];let current=null;
 const $=id=>document.getElementById(id);
-function currency(){return $('currency').value}
+function currency(){return $('currency').value || 'BDT'}
 function cash(value){return currency()==='SAR'?'﷼ '+Number(value).toLocaleString('en-US'):'৳ '+Number(value).toLocaleString('en-US')}
 function wa(message){window.open(WA+'?text='+encodeURIComponent(message),'_blank','noopener')}
 function safeText(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
