@@ -3,378 +3,415 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PHype VPN Reseller Catalog</title>
+  <title>Ashik All VPN Service | KSA VPN Reseller Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
   <style>
-    :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --card: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-glow: rgba(56, 189, 248, 0.35);
-      --wa: #25d366;
-      --wa-dark: #16a34a;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      overflow-x: hidden;
+      background-color: #0b1120;
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-
-    .container { max-width: 1120px; margin: 0 auto; padding: 20px 16px 48px; }
-
-    /* Fade-in Animation */
-    @keyframes fadeInUp {
-      from { opacity: 0; transform: translateY(18px); }
-      to { opacity: 1; transform: translateY(0); }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.75);
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      backdrop-filter: blur(10px);
     }
-
-    /* Ripple Click Effect */
-    .ripple-container {
-      position: relative;
-      overflow: hidden;
-    }
-    .ripple {
-      position: absolute;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.35);
-      transform: scale(0);
-      animation: ripple-anim 0.6s linear;
-      pointer-events: none;
-    }
-    @keyframes ripple-anim {
-      to { transform: scale(4); opacity: 0; }
-    }
-
-    header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-      margin-bottom: 24px;
-      animation: fadeInUp 0.6s ease-out;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      border: 1px solid rgba(56, 189, 248, 0.3);
-    }
-
-    header h1 { font-size: 28px; margin-bottom: 8px; }
-    header p { color: var(--muted); max-width: 700px; font-size: 15px; }
-
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin: 20px 0 28px;
-    }
-
-    .metric-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-      animation: fadeInUp 0.6s ease-out backwards;
-    }
-    .metric-card:nth-child(2) { animation-delay: 0.1s; }
-    .metric-card:nth-child(3) { animation-delay: 0.2s; }
-    .metric-card:nth-child(4) { animation-delay: 0.3s; }
-    .metric-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-      box-shadow: 0 6px 20px var(--accent-glow);
-    }
-
-    .metric-label { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
-    .metric-value { font-size: 26px; font-weight: 700; color: var(--accent); }
-
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 18px;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .search-input {
-      flex: 1;
-      min-width: 220px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 16px;
-      color: var(--text);
-      font-size: 14px;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-    .search-input:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
-    }
-
-    .currency-toggle { display: flex; gap: 6px; }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 10px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .btn:active { transform: scale(0.95); }
-    .btn.active {
-      background: var(--accent);
-      color: #0b1120;
-      border-color: var(--accent);
-      box-shadow: 0 4px 12px var(--accent-glow);
-    }
-    .btn-wa {
-      background: var(--wa);
-      color: #052e16;
-      border-color: var(--wa);
-    }
-    .btn-wa:hover {
-      background: var(--wa-dark);
-      color: #fff;
-      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.4);
-    }
-
-    h2 {
-      font-size: 20px;
-      margin: 28px 0 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
-      animation: fadeInUp 0.5s ease-out backwards;
-    }
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: var(--accent);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
-    }
-    .card h3 { font-size: 16px; color: #fff; margin-bottom: 6px; }
-
-    .tier-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    .tier-table th, .tier-table td {
-      padding: 6px 4px;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-    }
-    .tier-table th { color: var(--muted); font-weight: 500; }
-
-    .note { font-size: 12px; color: var(--muted); }
-
-    footer {
-      margin-top: 40px;
-      padding: 28px 20px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      text-align: center;
-    }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 16px;
+    .pin-btn.active {
+      background: #2563eb;
+      border-color: #3b82f6;
+      color: #ffffff;
     }
   </style>
 </head>
-<body>
-  <div class="container">
-    <header>
-      <span class="badge">Ashik All VPN Service • Official Panel</span>
-      <h1>PHype VPN Reseller Catalog</h1>
-      <p>সৌদি আরব ও মধ্যপ্রাচ্যসহ সকল রিজিয়নের জন্য বিশ্বস্ত V2RAY ও SSH VPN রিসেলার প্যানেল। সরাসরি WhatsApp-এর মাধ্যমে দ্রুত অর্ডার, রিসেলার সাপোর্ট ও ইনস্ট্যান্ট অ্যাক্টিভেশন।</p>
-    </header>
+<body class="min-h-screen flex flex-col">
 
-    <section class="metrics" aria-label="Dashboard Metrics">
-      <div class="metric-card">
-        <div class="metric-label">Total Resellers</div>
-        <div class="metric-value">2,860+ জন</div>
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-slate-900/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center font-bold text-lg shadow-lg shadow-blue-600/30">
+          <i class="fa-solid fa-shield-halved text-white"></i>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-white leading-tight">Ashik All VPN Service</h1>
+          <p class="text-xs text-slate-400">KSA Wholesale Reseller Store</p>
+        </div>
       </div>
-      <div class="metric-card">
-        <div class="metric-label">Active Resellers</div>
-        <div class="metric-value">সক্রিয় (Live)</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Priced VPN Catalog</div>
-        <div class="metric-value">17 টি</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Unpriced / Direct WA</div>
-        <div class="metric-value">20 টি</div>
-      </div>
-    </section>
 
-    <div class="toolbar">
-      <input id="search" class="search-input" type="search" placeholder="VPN নাম দিয়ে খুঁজুন..." />
-      <div class="currency-toggle">
-        <button id="btn-both" class="btn active ripple-container" type="button">BDT + SAR</button>
-        <button id="btn-bdt" class="btn ripple-container" type="button">BDT</button>
-        <button id="btn-sar" class="btn ripple-container" type="button">SAR</button>
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Currency Toggle -->
+        <button id="currencyToggle" onclick="toggleCurrency()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-amber-400 transition">
+          BDT (৳)
+        </button>
+
+        <!-- Cart Button -->
+        <button onclick="openCartModal()" class="relative px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium flex items-center gap-2 transition">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cartCount" class="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-rose-500 text-white text-xs font-bold flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto w-full px-4 py-6 flex-1">
+    <!-- Search Bar -->
+    <div class="mb-6">
+      <div class="relative max-w-md mx-auto sm:mx-0">
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+        <input
+          id="searchInput"
+          type="text"
+          oninput="renderCatalog()"
+          placeholder="VPN খুঁজুন (যেমন: UVPN, FPlus, HC)..."
+          class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-blue-500"
+        />
       </div>
     </div>
 
-    <h2>প্রাইসড VPN ক্যাটালগ (PIN টিয়ার প্রাইসিং)</h2>
-    <div id="priced-grid" class="grid"></div>
+    <!-- Catalog Grid -->
+    <div id="catalogGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4"></div>
+  </main>
 
-    <h2>আনপ্রাইসড VPN লোগো (সরাসরি WhatsApp অর্ডার)</h2>
-    <div id="unpriced-grid" class="grid"></div>
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-slate-900/60 py-5 mt-10">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <p>© 2026 Ashik All VPN Official. All rights reserved.</p>
+      <a id="footerWaLink" href="https://wa.me/8801700000000" target="_blank" class="flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-medium">
+        <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Support
+      </a>
+    </div>
+  </footer>
 
-    <footer>
-      <h2>Contact Us</h2>
-      <p class="note">স্টক অ্যালার্ট, নতুন VPN আপডেট এবং দৈনিক SAR/BDT রেট জানতে আমাদের WhatsApp-এ যুক্ত হন।</p>
-      <div class="footer-links">
-        <a class="btn btn-wa ripple-container" href="https://wa.me/8801731540460" target="_blank" rel="noopener">WhatsApp চ্যাট (+880 1731-540460)</a>
-        <a class="btn ripple-container" href="https://whatsapp.com/channel/0029VbDku7pJuyAH4bM8mf1d" target="_blank" rel="noopener">Official WhatsApp Channel</a>
-        <a class="btn ripple-container" href="https://wa.me/message/3G4CTY3FAM57B1" target="_blank" rel="noopener">Saved WhatsApp Message Link</a>
+  <!-- Product Detail Modal -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
+    <div class="glass-card w-full max-w-md rounded-2xl overflow-hidden shadow-2xl border border-slate-700">
+      <!-- Modal Header -->
+      <div class="p-4 border-b border-slate-700 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img id="modalLogo" src="" alt="VPN Logo" class="w-12 h-12 rounded-xl object-cover bg-slate-800 border border-slate-700" onerror="this.src='https://placehold.co/100x100/1e293b/38bdf8?text=VPN'">
+          <div>
+            <h2 id="modalTitle" class="text-lg font-bold text-white"></h2>
+            <p class="text-xs text-emerald-400"><i class="fa-solid fa-circle-check"></i> Instant Delivery Available</p>
+          </div>
+        </div>
+        <button onclick="closeProductModal()" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
       </div>
-    </footer>
+
+      <!-- Modal Body -->
+      <div class="p-5 space-y-5">
+        <!-- PIN Selection -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-2 uppercase tracking-wider">পিন প্যাকেজ সিলেক্ট করুন</label>
+          <div class="grid grid-cols-2 gap-2.5" id="pinButtons">
+            <button onclick="selectPin(100)" data-pin="100" class="pin-btn active py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-sm font-semibold transition">100 PIN</button>
+            <button onclick="selectPin(150)" data-pin="150" class="pin-btn py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-sm font-semibold transition">150 PIN</button>
+            <button onclick="selectPin(250)" data-pin="250" class="pin-btn py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-sm font-semibold transition">250 PIN</button>
+            <button onclick="selectPin(500)" data-pin="500" class="pin-btn py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-sm font-semibold transition">500 PIN</button>
+          </div>
+        </div>
+
+        <!-- Quantity Selector -->
+        <div class="flex items-center justify-between bg-slate-900/70 p-3 rounded-xl border border-slate-800">
+          <span class="text-sm text-slate-300 font-medium">পরিমাণ (Quantity)</span>
+          <div class="flex items-center gap-3">
+            <button onclick="changeQty(-1)" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold flex items-center justify-center">−</button>
+            <span id="modalQty" class="w-6 text-center font-bold text-white">1</span>
+            <button onclick="changeQty(1)" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold flex items-center justify-center">+</button>
+          </div>
+        </div>
+
+        <!-- Live Price Summary -->
+        <div class="bg-slate-900/90 p-3.5 rounded-xl border border-slate-800 flex items-center justify-between">
+          <div>
+            <p class="text-xs text-slate-400">মোট মূল্য (Total Price)</p>
+            <p id="modalPriceMain" class="text-xl font-bold text-amber-400">৳0</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs text-slate-400">অন্যান্য কারেন্সি</p>
+            <p id="modalPriceAlt" class="text-sm font-semibold text-slate-300">0 SAR</p>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="space-y-2.5">
+          <div class="grid grid-cols-2 gap-2.5">
+            <button onclick="addToCart()" class="py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-sm font-semibold flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+            <button onclick="buyNow()" class="py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-bolt"></i> Buy Now
+            </button>
+          </div>
+          <button onclick="orderViaWhatsApp()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold flex items-center justify-center gap-2 transition">
+            <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Support & Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
+    <div class="glass-card w-full max-w-md rounded-2xl overflow-hidden shadow-2xl border border-slate-700 flex flex-col max-h-[85vh]">
+      <div class="p-4 border-b border-slate-700 flex items-center justify-between">
+        <h2 class="text-lg font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-cart-shopping text-blue-400"></i> আপনার কার্ট
+        </h2>
+        <button onclick="closeCartModal()" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="cartItems" class="p-4 overflow-y-auto flex-1 space-y-3"></div>
+
+      <div class="p-4 border-t border-slate-700 bg-slate-900/90 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm text-slate-300">সর্বমোট (Grand Total)</span>
+          <span id="cartTotal" class="text-lg font-bold text-amber-400">৳0</span>
+        </div>
+        <button onclick="checkoutCartWhatsApp()" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold flex items-center justify-center gap-2 transition">
+          <i class="fa-brands fa-whatsapp text-lg"></i> Payment & Order on WhatsApp
+        </button>
+      </div>
+    </div>
   </div>
 
   <script>
-    const WA_URL = "https://wa.me/8801731540460";
-    const pricedVpns = [
-      { name: "Rajon V2RAY", tiers: [ { pin: 50, bdt: "4,140 BDT", sar: "SAR 123" }, { pin: 100, bdt: "8,240 BDT", sar: "SAR 246" }, { pin: 150, bdt: "11,620 BDT", sar: "SAR 347" }, { pin: 250, bdt: "16,680 BDT", sar: "SAR 499" }, { pin: 500, bdt: "21,480 BDT", sar: "SAR 643" } ] },
-      { name: "CK TUNNEL V2RAY", tiers: [ { pin: 50, bdt: "4,350 BDT", sar: "SAR 130" }, { pin: 100, bdt: "8,550 BDT", sar: "SAR 256" }, { pin: 150, bdt: "12,000 BDT", sar: "SAR 359" }, { pin: 250, bdt: "17,200 BDT", sar: "SAR 515" }, { pin: 500, bdt: "22,100 BDT", sar: "SAR 661" } ] },
-      { name: "Toofan V2 MAX", tiers: [ { pin: 50, bdt: "4,320 BDT", sar: "SAR 129" }, { pin: 100, bdt: "8,520 BDT", sar: "SAR 255" }, { pin: 150, bdt: "11,980 BDT", sar: "SAR 358" }, { pin: 250, bdt: "17,150 BDT", sar: "SAR 513" }, { pin: 500, bdt: "22,050 BDT", sar: "SAR 660" } ] },
-      { name: "SPIDER SSH VPN", tiers: [ { pin: 50, bdt: "1,750 BDT", sar: "SAR 52" }, { pin: 100, bdt: "2,450 BDT", sar: "SAR 73" }, { pin: 150, bdt: "3,400 BDT", sar: "SAR 101" }, { pin: 250, bdt: "4,850 BDT", sar: "SAR 145" }, { pin: 500, bdt: "9,000 BDT", sar: "SAR 269" } ] },
-      { name: "Friends VIP VPN", tiers: [] },
-      { name: "GHOST V2RAY", tiers: [] },
-      { name: "SHAWON VIP", tiers: [] },
-      { name: "MSQ V2RAY OFFICIAL", tiers: [] },
-      { name: "CLOUD VEDRAY", tiers: [] },
-      { name: "MR VIP PROXY", tiers: [] },
-      { name: "Tamanna VIP NET", tiers: [] },
-      { name: "Starlink V2ray", tiers: [] },
-      { name: "FV V2RAY", tiers: [] },
-      { name: "CLOUD V2RAY VIP", tiers: [] },
-      { name: "ALO PLUS V2RAY", tiers: [] }
+    // আপনার আসল WhatsApp নম্বর এখানে বসান (দেশের কোডসহ, + ছাড়া)
+    const WHATSAPP_NUMBER = "8801700000000";
+    const SAR_RATE = 32; // 1 SAR = 32 BDT (প্রয়োজন অনুযায়ী পরিবর্তন করতে পারবেন)
+
+    // আপনার logos/ ফোল্ডারে থাকা ইমেজগুলোর নামের সাথে মিল রেখে এখানে নাম ও পাথ দিন
+    const vpnCatalog = [
+      { id: 1, name: "UVPN", logo: "logos/uvpn.jpg", base100BDT: 2400 },
+      { id: 2, name: "FPlus VPN", logo: "logos/fplus.jpg", base100BDT: 2500 },
+      { id: 3, name: "HC VPN", logo: "logos/hc.jpg", base100BDT: 2200 },
+      { id: 4, name: "B-VIP VPN", logo: "logos/bvip.jpg", base100BDT: 2600 },
+      { id: 5, name: "S-VIP VPN", logo: "logos/svip.jpg", base100BDT: 2400 },
+      { id: 6, name: "KSA Pro VPN", logo: "logos/ksapro.jpg", base100BDT: 2800 },
+      { id: 7, name: "Star VPN", logo: "logos/star.jpg", base100BDT: 2300 },
+      { id: 8, name: "Speed Net VPN", logo: "logos/speednet.jpg", base100BDT: 2450 }
     ];
 
-    const unpricedVpns = [
-      "Toofan is King", "VSM PRO", "Boltnet VPN", "SUN VPN", "LEMON VIP NET",
-      "1 POWER Net VPN (iPOWER Net VPN)", "Shaheb VIP VPN", "STARLINK VPN", "MS Net VPN", "Next Tunnel VPN",
-      "Masafi Tunnel", "JF Plus VPN", "UVPN", "Q Tunnel", "Home Tunnel",
-      "Masafi Plus VPN", "N Social Lite", "Noor Social", "N SOCIAL", "AA"
-    ];
+    const pinMultipliers = {
+      100: 1.0,
+      150: 1.45,
+      250: 2.35,
+      500: 4.5
+    };
 
-    let currency = "both";
-    const searchEl = document.getElementById("search");
-    const pricedGrid = document.getElementById("priced-grid");
-    const unpricedGrid = document.getElementById("unpriced-grid");
+    let currency = "BDT";
+    let selectedVpn = null;
+    let selectedPin = 100;
+    let selectedQty = 1;
+    let cart = [];
 
-    // Ripple Click Animation Handler
-    function createRipple(event) {
-      const button = event.currentTarget;
-      const circle = document.createElement("span");
-      const diameter = Math.max(button.clientWidth, button.clientHeight);
-      const radius = diameter / 2;
-      circle.style.width = circle.style.height = `${diameter}px`;
-      const rect = button.getBoundingClientRect();
-      circle.style.left = `${event.clientX - rect.left - radius}px`;
-      circle.style.top = `${event.clientY - rect.top - radius}px`;
-      circle.classList.add("ripple");
-      const ripple = button.getElementsByClassName("ripple")[0];
-      if (ripple) ripple.remove();
-      button.appendChild(circle);
+    document.getElementById("footerWaLink").href = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+    function formatMoney(bdtAmount) {
+      if (currency === "BDT") {
+        return `৳${Math.round(bdtAmount).toLocaleString()}`;
+      } else {
+        return `${(bdtAmount / SAR_RATE).toFixed(2)} SAR`;
+      }
     }
 
-    function attachRipples() {
-      document.querySelectorAll(".ripple-container, .btn").forEach(btn => {
-        btn.removeEventListener("click", createRipple);
-        btn.addEventListener("click", createRipple);
+    function toggleCurrency() {
+      currency = currency === "BDT" ? "SAR" : "BDT";
+      document.getElementById("currencyToggle").innerText = currency === "BDT" ? "BDT (৳)" : "SAR (﷼)";
+      renderCatalog();
+      if (selectedVpn) updateModalPrice();
+      renderCart();
+    }
+
+    function renderCatalog() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const grid = document.getElementById("catalogGrid");
+      const filtered = vpnCatalog.filter(v => v.name.toLowerCase().includes(q));
+
+      grid.innerHTML = filtered.map(vpn => `
+        <div onclick="openProductModal(${vpn.id})" class="glass-card rounded-2xl p-3 cursor-pointer hover:border-blue-500 hover:-translate-y-0.5 transition flex flex-col items-center text-center group">
+          <img
+            src="${vpn.logo}"
+            alt="${vpn.name}"
+            onerror="this.src='https://placehold.co/120x120/1e293b/38bdf8?text=${encodeURIComponent(vpn.name)}'"
+            class="w-20 h-20 rounded-2xl object-cover bg-slate-800 border border-slate-700 mb-3 group-hover:scale-105 transition"
+          />
+          <h3 class="text-sm font-bold text-white line-clamp-1">${vpn.name}</h3>
+          <p class="text-xs text-slate-400 mt-0.5">শুরু ${formatMoney(vpn.base100BDT)}</p>
+          <span class="mt-2.5 w-full py-1.5 rounded-lg bg-blue-600/20 text-blue-400 text-xs font-semibold group-hover:bg-blue-600 group-hover:text-white transition">
+            প্যাকেজ দেখুন
+          </span>
+        </div>
+      `).join("");
+    }
+
+    function openProductModal(id) {
+      selectedVpn = vpnCatalog.find(v => v.id === id);
+      selectedPin = 100;
+      selectedQty = 1;
+
+      document.getElementById("modalLogo").src = selectedVpn.logo;
+      document.getElementById("modalTitle").innerText = selectedVpn.name;
+      document.getElementById("modalQty").innerText = selectedQty;
+
+      document.querySelectorAll(".pin-btn").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.pin) === 100);
       });
+
+      updateModalPrice();
+      const modal = document.getElementById("productModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
     }
 
-    function render() {
-      const q = searchEl.value.trim().toLowerCase();
-
-      pricedGrid.innerHTML = pricedVpns
-        .filter(v => v.name.toLowerCase().includes(q))
-        .map((v, idx) => {
-          const body = v.tiers.length
-            ? `<table class="tier-table"><thead><tr><th>PIN</th><th>Price</th></tr></thead><tbody>` +
-              v.tiers.map(t => {
-                const price = currency === "bdt" ? t.bdt : currency === "sar" ? t.sar : `${t.bdt} / ${t.sar}`;
-                return `<tr><td>${t.pin} Pin</td><td>${price}</td></tr>`;
-              }).join("") + `</tbody></table>`
-            : `<p class="note">টিয়ার রেট জানতে সরাসরি WhatsApp-এ যোগাযোগ করুন।</p>`;
-
-          const waText = encodeURIComponent(`Hi, I want to order ${v.name} reseller PINs.`);
-          return `<article class="card" style="animation-delay: ${idx * 0.04}s"><div><h3>${v.name}</h3>${body}</div><a class="btn btn-wa ripple-container" href="${WA_URL}?text=${waText}" target="_blank" rel="noopener">Buy Now</a></article>`;
-        }).join("");
-
-      unpricedGrid.innerHTML = unpricedVpns
-        .filter(name => name.toLowerCase().includes(q))
-        .map((name, idx) => {
-          const waText = encodeURIComponent(`Hi, I want details and price for ${name}.`);
-          return `<article class="card" style="animation-delay: ${idx * 0.03}s"><div><h3>${name}</h3><p class="note">No price shown • Order via WhatsApp</p></div><a class="btn btn-wa ripple-container" href="${WA_URL}?text=${waText}" target="_blank" rel="noopener">WhatsApp</a></article>`;
-        }).join("");
-
-      attachRipples();
+    function closeProductModal() {
+      const modal = document.getElementById("productModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
     }
 
-    ["both", "bdt", "sar"].forEach(mode => {
-      document.getElementById("btn-" + mode).addEventListener("click", () => {
-        currency = mode;
-        document.querySelectorAll(".currency-toggle .btn").forEach(b => b.classList.remove("active"));
-        document.getElementById("btn-" + mode).classList.add("active");
-        render();
+    function selectPin(pin) {
+      selectedPin = pin;
+      document.querySelectorAll(".pin-btn").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.pin) === pin);
       });
-    });
+      updateModalPrice();
+    }
 
-    searchEl.addEventListener("input", render);
-    render();
+    function changeQty(delta) {
+      selectedQty = Math.max(1, selectedQty + delta);
+      document.getElementById("modalQty").innerText = selectedQty;
+      updateModalPrice();
+    }
+
+    function getCurrentItemBDT() {
+      if (!selectedVpn) return 0;
+      return selectedVpn.base100BDT * pinMultipliers[selectedPin] * selectedQty;
+    }
+
+    function updateModalPrice() {
+      const totalBDT = getCurrentItemBDT();
+      const sar = (totalBDT / SAR_RATE).toFixed(2);
+      if (currency === "BDT") {
+        document.getElementById("modalPriceMain").innerText = `৳${Math.round(totalBDT).toLocaleString()}`;
+        document.getElementById("modalPriceAlt").innerText = `${sar} SAR`;
+      } else {
+        document.getElementById("modalPriceMain").innerText = `${sar} SAR`;
+        document.getElementById("modalPriceAlt").innerText = `৳${Math.round(totalBDT).toLocaleString()}`;
+      }
+    }
+
+    function addToCart() {
+      if (!selectedVpn) return;
+      const existing = cart.find(i => i.id === selectedVpn.id && i.pin === selectedPin);
+      if (existing) {
+        existing.qty += selectedQty;
+      } else {
+        cart.push({
+          id: selectedVpn.id,
+          name: selectedVpn.name,
+          logo: selectedVpn.logo,
+          pin: selectedPin,
+          qty: selectedQty,
+          unitBDT: selectedVpn.base100BDT * pinMultipliers[selectedPin]
+        });
+      }
+      updateCartBadge();
+      closeProductModal();
+      openCartModal();
+    }
+
+    function buyNow() {
+      addToCart();
+    }
+
+    function orderViaWhatsApp() {
+      if (!selectedVpn) return;
+      const totalBDT = Math.round(getCurrentItemBDT());
+      const totalSAR = (totalBDT / SAR_RATE).toFixed(2);
+      const msg = `আসসালামু আলাইকুম, আমি নিচের VPN প্যাকেজটি নিতে চাই:\n\n• VPN: ${selectedVpn.name}\n• Package: ${selectedPin} PIN\n• Quantity: ${selectedQty}\n• Total: ৳${totalBDT} / ${totalSAR} SAR`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function updateCartBadge() {
+      const count = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("cartCount").innerText = count;
+    }
+
+    function openCartModal() {
+      renderCart();
+      const modal = document.getElementById("cartModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeCartModal() {
+      const modal = document.getElementById("cartModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCartBadge();
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById("cartItems");
+      if (cart.length === 0) {
+        container.innerHTML = `<p class="text-center text-slate-400 py-8 text-sm">আপনার কার্টটি এখন খালি।</p>`;
+        document.getElementById("cartTotal").innerText = formatMoney(0);
+        return;
+      }
+
+      let grandBDT = 0;
+      container.innerHTML = cart.map((item, idx) => {
+        const subBDT = item.unitBDT * item.qty;
+        grandBDT += subBDT;
+        return `
+          <div class="flex items-center justify-between gap-3 bg-slate-900/70 p-3 rounded-xl border border-slate-800">
+            <div class="flex items-center gap-3">
+              <img src="${item.logo}" onerror="this.src='https://placehold.co/80x80/1e293b/38bdf8?text=VPN'" class="w-10 h-10 rounded-lg object-cover bg-slate-800" />
+              <div>
+                <h4 class="text-sm font-bold text-white">${item.name}</h4>
+                <p class="text-xs text-slate-400">${item.pin} PIN × ${item.qty}</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-sm font-semibold text-amber-400">${formatMoney(subBDT)}</span>
+              <button onclick="removeFromCart(${idx})" class="text-rose-400 hover:text-rose-300 text-sm">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("cartTotal").innerText = formatMoney(grandBDT);
+    }
+
+    function checkoutCartWhatsApp() {
+      if (cart.length === 0) return;
+      let totalBDT = 0;
+      let lines = cart.map(item => {
+        const sub = item.unitBDT * item.qty;
+        totalBDT += sub;
+        return `• ${item.name} (${item.pin} PIN) × ${item.qty} = ৳${Math.round(sub)}`;
+      }).join("\n");
+
+      const msg = `আসসালামু আলাইকুম, আমার অর্ডার ডিটেইলস:\n\n${lines}\n\n• সর্বমোট: ৳${Math.round(totalBDT)} / ${(totalBDT / SAR_RATE).toFixed(2)} SAR`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    // Initial Render
+    renderCatalog();
   </script>
 </body>
 </html>
