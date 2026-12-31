@@ -3,7 +3,7 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101827">
 <title>VPN Reseller Store KSA</title>
 
@@ -61,7 +61,10 @@ padding:38px 15px;
 text-align:center;
 background:linear-gradient(135deg,#fff,#eaf1fb);
 }
-.hero h1{font-size:clamp(25px,5vw,40px);margin:0 0 12px}
+.hero h1{
+font-size:clamp(25px,5vw,40px);
+margin:0 0 12px;
+}
 .hero p{
 color:#596579;
 max-width:700px;
@@ -87,8 +90,58 @@ color:#bd8420;
 font-size:22px;
 }
 .stat span{font-size:12px;color:var(--muted)}
+
+.reseller-panel{
+max-width:680px;
+margin:25px auto 0;
+padding:19px;
+border:2px solid #d6a844;
+border-radius:19px;
+background:linear-gradient(135deg,#101827,#263e5a);
+box-shadow:0 12px 28px rgba(16,24,39,.16);
+}
+.reseller-heading{
+color:#f4c45e;
+font-size:19px;
+font-weight:900;
+letter-spacing:1px;
+margin-bottom:15px;
+}
+.reseller-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+.reseller-number{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(244,196,94,.3);
+border-radius:13px;
+padding:17px 8px;
+}
+.reseller-number strong{
+display:block;
+font-size:clamp(27px,6vw,38px);
+color:#f4c45e;
+margin-bottom:6px;
+}
+.reseller-number.active strong{color:#55e39a}
+.reseller-number span{
+font-size:11px;
+color:#e1e8f0;
+font-weight:bold;
+letter-spacing:.5px;
+}
+.reseller-note{
+color:#cbd5e1;
+font-size:12px;
+margin:13px 0 0;
+}
 main{max-width:1250px;margin:auto;padding:28px 15px}
-.section-title{text-align:center;font-size:25px;margin:12px 0 8px}
+.section-title{
+text-align:center;
+font-size:25px;
+margin:12px 0 8px;
+}
 .section-desc{
 text-align:center;
 color:var(--muted);
@@ -350,6 +403,10 @@ cursor:pointer;
 .pin-options{gap:4px}
 .pin{font-size:12px}
 .modal-actions{flex-direction:column}
+.reseller-panel{padding:13px}
+.reseller-grid{gap:8px}
+.reseller-number{padding:14px 5px}
+.reseller-number span{font-size:10px}
 }
 </style>
 </head>
@@ -372,11 +429,31 @@ cursor:pointer;
 এবং WhatsApp-এর মাধ্যমে সহজেই অর্ডার কনফার্ম করুন।
 আমাদের সাপোর্ট টিম আপনার পাশে রয়েছে ২৪ ঘণ্টা।
 </p>
+
 <div class="stats">
 <div class="stat"><strong>43+</strong><span>VPN Services</span></div>
 <div class="stat"><strong>24/7</strong><span>WhatsApp Support</span></div>
 <div class="stat"><strong>5</strong><span>PIN Packages</span></div>
 </div>
+
+<!-- RESELLER STATISTICS -->
+<div class="reseller-panel">
+<div class="reseller-heading">OUR RESELLER COMMUNITY</div>
+<div class="reseller-grid">
+<div class="reseller-number">
+<strong>2,870</strong>
+<span>TOTAL RESELLERS</span>
+</div>
+<div class="reseller-number active">
+<strong>2,725</strong>
+<span>CURRENTLY ACTIVE RESELLERS</span>
+</div>
+</div>
+<p class="reseller-note">
+Our Growing VPN Reseller Network
+</p>
+</div>
+
 </section>
 
 <main id="products">
@@ -483,10 +560,6 @@ Order Cart on WhatsApp
 
 <script>
 
-// IMPORTANT:
-// All 43 logo images are loaded directly from GitHub.
-// Keep the image files in the repository's main/root folder.
-
 const LOGO_BASE =
 "https://raw.githubusercontent.com/phypesiam-hash/vpnResellerStoreKSA.online/main/";
 
@@ -521,13 +594,13 @@ const products = [
 ["Home Tunnel","1798691692914.jpg"],
 ["UVPN","1798692351786.jpg"],
 ["ALO PLUS V2RAY","1798692267217.jpg"],
-["Tamanna VIP NET","1798692916729.jpg"],
+["Tamanna V2ray","1798692916729.jpg"],
 ["JF Plus VPN","1798691934521.jpg"],
 ["Masafi Tunnel","1798691682054.jpg"],
 ["CLOUD V2RAY VIP","1798692082010.jpg"],
 ["Rajon V2RAY","1798692848889.jpg"],
 ["N SOCIAL","1798691937383.jpg"],
-["AA VPN","1798692159491.jpg"],
+["AA King V2ray","1798692159491.jpg"],
 ["TOOFAN V2RAY","1798692264099.jpg"],
 ["Toofan is King","1798692453623.jpg"],
 ["CROWN V2RAY","1798692078628.jpg"],
@@ -556,7 +629,7 @@ const prices = {
 "Rajon V2RAY":[[4140,8240,11620,16680,21480],[123,246,347,499,643]],
 "MR VIP PROXY":[[4260,8460,11880,17020,21900],[127,253,355,509,655]],
 "Toofan V2 MAX":[[4320,8520,11980,17150,22050],[129,255,358,513,660]],
-"Tamanna VIP NET":[[4190,8320,11720,16820,21630],[125,249,350,503,647]],
+"Tamanna V2ray":[[4190,8320,11720,16820,21630],[125,249,350,503,647]],
 "CLOUDLINK V2RAY":[[4290,8490,11920,17080,21980],[128,254,356,511,658]]
 };
 
@@ -578,7 +651,6 @@ const currencyIndex=document.getElementById("currency").value==="BDT"?0:1;
 return prices[name][currencyIndex][index];
 }
 
-// Create product card and load its GitHub image.
 function createProductCard(product){
 const name=product[0];
 const image=product[1];
@@ -594,10 +666,8 @@ const img=document.createElement("img");
 img.src=LOGO_BASE+encodeURIComponent(image);
 img.alt=name;
 img.loading="lazy";
-
 img.onerror=function(){
 console.error("Logo could not load:",LOGO_BASE+image);
-this.alt=name+" logo unavailable";
 this.style.display="none";
 };
 
@@ -720,7 +790,6 @@ function backdropClose(event){
 if(event.target.id==="modalBg")closeModal();
 }
 
-// Both customer number and reseller username are required.
 function getCurrentOrder(){
 if(!selectedProduct){
 alert("Please select a VPN first.");
