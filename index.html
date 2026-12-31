@@ -3,333 +3,353 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101827">
 <title>VPN Reseller Store KSA</title>
 
 <style>
 :root{
-  --navy:#101827;
-  --navy2:#1c2d45;
-  --gold:#efb943;
-  --green:#16a34a;
-  --bg:#f3f6fb;
-  --muted:#687386;
+--navy:#101827;
+--navy2:#263e5a;
+--gold:#efb943;
+--green:#16a34a;
+--bg:#f3f6fb;
+--muted:#687386;
 }
 *{box-sizing:border-box}
 body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--bg);
-  color:#172033;
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:var(--bg);
+color:#172033;
 }
 header{
-  padding:25px 15px;
-  text-align:center;
-  color:white;
-  background:linear-gradient(120deg,#101827,#263e5a);
+padding:25px 15px;
+text-align:center;
+color:white;
+background:linear-gradient(120deg,#101827,#263e5a);
 }
 .brand{
-  color:#f4c45e;
-  font-size:27px;
-  font-weight:900;
-  letter-spacing:.5px;
+color:#f4c45e;
+font-size:27px;
+font-weight:900;
+letter-spacing:.5px;
 }
 header p{color:#d7e0ed;margin:9px 0}
 .header-actions{
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-top:17px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+margin-top:17px;
 }
 .btn{
-  border:0;
-  border-radius:10px;
-  padding:12px 17px;
-  font-weight:700;
-  cursor:pointer;
-  text-decoration:none;
-  display:inline-block;
-  text-align:center;
+border:0;
+border-radius:10px;
+padding:12px 17px;
+font-weight:700;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+text-align:center;
 }
 .gold{background:var(--gold);color:#171717}
 .green{background:var(--green);color:white}
 .dark{background:var(--navy);color:white}
 .hero{
-  padding:38px 15px;
-  text-align:center;
-  background:linear-gradient(135deg,#fff,#eaf1fb);
+padding:38px 15px;
+text-align:center;
+background:linear-gradient(135deg,#fff,#eaf1fb);
 }
 .hero h1{font-size:clamp(25px,5vw,40px);margin:0 0 12px}
 .hero p{
-  color:#596579;
-  max-width:700px;
-  margin:auto;
-  line-height:1.7;
+color:#596579;
+max-width:700px;
+margin:auto;
+line-height:1.7;
 }
 .stats{
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:24px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:12px;
+margin-top:24px;
 }
 .stat{
-  background:white;
-  padding:14px 23px;
-  border-radius:13px;
-  box-shadow:0 5px 20px #15243a12;
+background:white;
+padding:14px 23px;
+border-radius:13px;
+box-shadow:0 5px 20px #15243a12;
 }
 .stat strong{
-  display:block;
-  color:#bd8420;
-  font-size:22px;
+display:block;
+color:#bd8420;
+font-size:22px;
 }
 .stat span{font-size:12px;color:var(--muted)}
 main{max-width:1250px;margin:auto;padding:28px 15px}
 .section-title{text-align:center;font-size:25px;margin:12px 0 8px}
 .section-desc{
-  text-align:center;
-  color:var(--muted);
-  margin:0 0 22px;
-  font-size:14px;
+text-align:center;
+color:var(--muted);
+margin:0 0 22px;
+font-size:14px;
 }
 .toolbar{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-bottom:22px;
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-bottom:22px;
 }
 .toolbar input,.toolbar select{
-  padding:13px;
-  border:1px solid #dce2eb;
-  border-radius:10px;
-  background:white;
-  font-size:15px;
+padding:13px;
+border:1px solid #dce2eb;
+border-radius:10px;
+background:white;
+font-size:15px;
 }
 .toolbar input{flex:1;min-width:180px}
 .group-heading{
-  margin:30px 0 15px;
-  padding:14px 16px;
-  background:linear-gradient(110deg,#142238,#263e5a);
-  color:white;
-  border-radius:12px;
+margin:30px 0 15px;
+padding:14px 16px;
+background:linear-gradient(110deg,#142238,#263e5a);
+color:white;
+border-radius:12px;
 }
 .group-heading h2{margin:0 0 5px;font-size:19px}
 .group-heading p{margin:0;color:#d5dfec;font-size:13px}
 .grid{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:17px;
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:17px;
 }
 .card{
-  background:white;
-  border-radius:17px;
-  padding:13px;
-  text-align:center;
-  box-shadow:0 7px 22px #182b4510;
-  transition:.25s;
-  border:1px solid #e8edf4;
-  cursor:pointer;
-  min-width:0;
+background:white;
+border-radius:17px;
+padding:13px;
+text-align:center;
+box-shadow:0 7px 22px #182b4510;
+transition:transform .3s ease,box-shadow .3s ease;
+border:1px solid #e8edf4;
+cursor:pointer;
+min-width:0;
 }
 .card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 15px 30px #182b4520;
+transform:translateY(-6px);
+box-shadow:0 16px 32px #182b4520;
 }
 .logo-wrap{
-  height:145px;
-  background:#f8fafc;
-  border-radius:13px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  overflow:hidden;
-  padding:8px;
+height:155px;
+background:#fff;
+border-radius:14px;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+padding:5px;
+perspective:800px;
 }
 .logo-wrap img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  transition:transform .3s;
+width:100%;
+height:100%;
+object-fit:contain;
+transform:scale(1.08);
+filter:drop-shadow(0 7px 5px rgba(20,35,55,.16));
+transition:transform .35s ease,filter .35s ease;
 }
-.card:hover img{transform:scale(1.07)}
+.card:hover .logo-wrap img{
+transform:scale(1.18) rotateY(5deg);
+filter:drop-shadow(0 12px 9px rgba(20,35,55,.22));
+}
 .card h3{font-size:15px;margin:13px 0 7px}
 .card small{color:#7b8493}
 .card-price{
-  margin:9px 0 0;
-  color:#a16b0b;
-  font-size:13px;
-  font-weight:bold;
+margin:9px 0 0;
+color:#a16b0b;
+font-size:13px;
+font-weight:bold;
 }
 .view{
-  margin-top:12px;
-  background:var(--navy);
-  color:white;
-  width:100%;
-  padding:11px;
-  border:0;
-  border-radius:9px;
-  font-weight:bold;
-  cursor:pointer;
+margin-top:12px;
+background:var(--navy);
+color:white;
+width:100%;
+padding:11px;
+border:0;
+border-radius:9px;
+font-weight:bold;
+cursor:pointer;
 }
 .trust{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:15px;
-  margin:38px 0;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin:38px 0;
 }
 .trust article{
-  background:white;
-  padding:20px;
-  border-radius:15px;
-  text-align:center;
-  box-shadow:0 5px 20px #15243a0c;
+background:white;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 20px #15243a0c;
 }
 .trust h3{margin:8px 0}
 .trust p{
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.6;
+color:var(--muted);
+font-size:14px;
+line-height:1.6;
 }
 footer{
-  background:var(--navy);
-  color:white;
-  text-align:center;
-  padding:32px 15px;
-  margin-top:35px;
+background:var(--navy);
+color:white;
+text-align:center;
+padding:32px 15px;
+margin-top:35px;
 }
 footer p{color:#c5cfdd;line-height:1.7}
 footer a{margin:5px}
 .modal-bg{
-  position:fixed;
-  inset:0;
-  background:#07111ddd;
-  z-index:10;
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:15px;
-  overflow:auto;
+position:fixed;
+inset:0;
+background:#07111ddd;
+z-index:10;
+display:none;
+align-items:center;
+justify-content:center;
+padding:15px;
+overflow:auto;
 }
 .modal-bg.show{display:flex}
 .modal{
-  background:white;
-  width:min(570px,100%);
-  max-height:95vh;
-  overflow:auto;
-  border-radius:20px;
-  padding:20px;
-  position:relative;
-  animation:pop .25s ease;
+background:white;
+width:min(570px,100%);
+max-height:95vh;
+overflow:auto;
+border-radius:20px;
+padding:20px;
+position:relative;
+animation:pop .25s ease;
 }
 @keyframes pop{
-  from{opacity:0;transform:translateY(20px) scale(.97)}
-  to{opacity:1;transform:none}
+from{opacity:0;transform:translateY(20px) scale(.97)}
+to{opacity:1;transform:none}
 }
 .close{
-  position:absolute;
-  right:13px;
-  top:12px;
-  border:0;
-  background:#edf0f5;
-  border-radius:50%;
-  width:36px;
-  height:36px;
-  font-size:21px;
-  cursor:pointer;
+position:absolute;
+right:13px;
+top:12px;
+border:0;
+background:#edf0f5;
+border-radius:50%;
+width:36px;
+height:36px;
+font-size:21px;
+cursor:pointer;
 }
 .detail-logo{
-  height:190px;
-  background:#f8fafc;
-  border-radius:14px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  padding:10px;
-  margin:22px 0 12px;
+height:200px;
+background:#fff;
+border-radius:15px;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:8px;
+margin:22px 0 12px;
 }
-.detail-logo img{width:100%;height:100%;object-fit:contain}
+.detail-logo img{
+width:100%;
+height:100%;
+object-fit:contain;
+transform:scale(1.08);
+filter:drop-shadow(0 9px 7px rgba(20,35,55,.18));
+}
 .modal h2{text-align:center;margin:8px}
 .sub{text-align:center;color:var(--muted);font-size:13px}
 .pin-options{
-  display:grid;
-  grid-template-columns:repeat(5,1fr);
-  gap:7px;
-  margin:17px 0;
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:7px;
+margin:17px 0;
 }
 .pin{
-  border:1px solid #d9e0ea;
-  background:#f8fafc;
-  padding:12px 3px;
-  border-radius:10px;
-  cursor:pointer;
-  font-weight:bold;
+border:1px solid #d9e0ea;
+background:#f8fafc;
+padding:12px 3px;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
 }
-.pin.active{background:var(--navy);color:white;border-color:var(--navy)}
+.pin.active{
+background:var(--navy);
+color:white;
+border-color:var(--navy);
+}
 .price{
-  text-align:center;
-  background:#fff8e8;
-  padding:14px;
-  border-radius:10px;
-  font-weight:bold;
-  color:#895900;
-  line-height:1.8;
+text-align:center;
+background:#fff8e8;
+padding:14px;
+border-radius:10px;
+font-weight:bold;
+color:#895900;
+line-height:1.8;
 }
 .field{margin:14px 0}
 .field label{
-  display:block;
-  font-weight:bold;
-  font-size:13px;
-  margin-bottom:7px;
+display:block;
+font-weight:bold;
+font-size:13px;
+margin-bottom:7px;
 }
 .field input{
-  width:100%;
-  padding:13px;
-  border:1px solid #d8dfeb;
-  border-radius:10px;
-  font-size:15px;
+width:100%;
+padding:13px;
+border:1px solid #d8dfeb;
+border-radius:10px;
+font-size:15px;
+}
+.field input:focus{
+outline:2px solid #efb943;
+border-color:#efb943;
 }
 .modal-actions{display:flex;gap:9px;margin-top:15px}
 .modal-actions button{flex:1}
 .cart-box{
-  margin-top:16px;
-  background:#f3f6fb;
-  padding:13px;
-  border-radius:12px;
+margin-top:16px;
+background:#f3f6fb;
+padding:13px;
+border-radius:12px;
 }
 .cart-box h3{margin:0 0 10px}
 .cart-item{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px;
-  padding:8px 0;
-  border-bottom:1px solid #dfe5ee;
-  font-size:13px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:8px;
+padding:8px 0;
+border-bottom:1px solid #dfe5ee;
+font-size:13px;
 }
 .remove{
-  border:0;
-  background:#fee2e2;
-  color:#991b1b;
-  border-radius:6px;
-  padding:5px 8px;
-  cursor:pointer;
+border:0;
+background:#fee2e2;
+color:#991b1b;
+border-radius:6px;
+padding:5px 8px;
+cursor:pointer;
 }
 @media(max-width:850px){
-  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:600px){
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .card{padding:9px}
-  .logo-wrap{height:115px}
-  .card h3{font-size:13px}
-  .trust{grid-template-columns:1fr}
-  .brand{font-size:22px}
-  .pin-options{gap:4px}
-  .pin{font-size:12px}
-  .modal-actions{flex-direction:column}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{padding:9px}
+.logo-wrap{height:125px}
+.card h3{font-size:13px}
+.trust{grid-template-columns:1fr}
+.brand{font-size:22px}
+.pin-options{gap:4px}
+.pin{font-size:12px}
+.modal-actions{flex-direction:column}
 }
 </style>
 </head>
@@ -337,133 +357,138 @@ footer a{margin:5px}
 <body>
 
 <header>
-  <div class="brand">VPN RESELLER STORE KSA</div>
-  <p>Your Trusted VPN Reseller Platform</p>
-  <div class="header-actions">
-    <a class="btn gold" href="#products">Explore VPNs</a>
-    <a class="btn green" href="https://wa.me/8801731540460" target="_blank">WhatsApp Support</a>
-  </div>
+<div class="brand">VPN RESELLER STORE KSA</div>
+<p>Your Trusted VPN Reseller Platform</p>
+<div class="header-actions">
+<a class="btn gold" href="#products">Explore VPNs</a>
+<a class="btn green" href="https://wa.me/8801731540460" target="_blank">WhatsApp Support</a>
+</div>
 </header>
 
 <section class="hero">
-  <h1>আপনার বিশ্বস্ত VPN রিসেলার প্ল্যাটফর্ম</h1>
-  <p>
-    আপনার পছন্দের VPN নির্বাচন করুন, PIN প্যাকেজ বেছে নিন
-    এবং WhatsApp-এর মাধ্যমে সহজেই অর্ডার কনফার্ম করুন।
-    আমাদের সাপোর্ট টিম আপনার পাশে রয়েছে ২৪ ঘণ্টা।
-  </p>
-  <div class="stats">
-    <div class="stat"><strong>43+</strong><span>VPN Services</span></div>
-    <div class="stat"><strong>24/7</strong><span>WhatsApp Support</span></div>
-    <div class="stat"><strong>5</strong><span>PIN Packages</span></div>
-  </div>
+<h1>আপনার বিশ্বস্ত VPN রিসেলার প্ল্যাটফর্ম</h1>
+<p>
+আপনার পছন্দের VPN নির্বাচন করুন, PIN প্যাকেজ বেছে নিন
+এবং WhatsApp-এর মাধ্যমে সহজেই অর্ডার কনফার্ম করুন।
+আমাদের সাপোর্ট টিম আপনার পাশে রয়েছে ২৪ ঘণ্টা।
+</p>
+<div class="stats">
+<div class="stat"><strong>43+</strong><span>VPN Services</span></div>
+<div class="stat"><strong>24/7</strong><span>WhatsApp Support</span></div>
+<div class="stat"><strong>5</strong><span>PIN Packages</span></div>
+</div>
 </section>
 
 <main id="products">
 
-  <h2 class="section-title">Our VPN Collection</h2>
-  <p class="section-desc">আপনার পছন্দের VPN খুঁজে নিন এবং প্যাকেজ নির্বাচন করুন।</p>
+<h2 class="section-title">Our VPN Collection</h2>
+<p class="section-desc">আপনার পছন্দের VPN খুঁজে নিন এবং প্যাকেজ নির্বাচন করুন।</p>
 
-  <div class="toolbar">
-    <input id="search" type="search" placeholder="Search VPN..." oninput="renderProducts()">
-    <select id="currency" onchange="renderProducts();updateDetailPrice()">
-      <option value="BDT">BDT — বাংলাদেশি টাকা</option>
-      <option value="SAR">SAR — Saudi SAR</option>
-    </select>
-  </div>
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search VPN..." oninput="renderProducts()">
+<select id="currency" onchange="renderProducts();updateDetailPrice()">
+<option value="BDT">BDT — বাংলাদেশি টাকা</option>
+<option value="SAR">SAR — Saudi SAR</option>
+</select>
+</div>
 
-  <div class="group-heading">
-    <h2>⭐ Premium VPN — Price List Available</h2>
-    <p>এই VPN-গুলোর প্রতিটি PIN প্যাকেজের নির্ধারিত মূল্য রয়েছে।</p>
-  </div>
-  <div class="grid" id="pricedGrid"></div>
+<div class="group-heading">
+<h2>⭐ Premium VPN — Price List Available</h2>
+<p>এই VPN-গুলোর প্রতিটি PIN প্যাকেজের নির্ধারিত মূল্য রয়েছে।</p>
+</div>
+<div class="grid" id="pricedGrid"></div>
 
-  <div class="group-heading">
-    <h2>🌐 Other VPN Collection</h2>
-    <p>এই VPN-গুলোর PIN প্যাকেজ পাওয়া যাবে। মূল্য WhatsApp-এ নিশ্চিত করুন।</p>
-  </div>
-  <div class="grid" id="unpricedGrid"></div>
+<div class="group-heading">
+<h2>🌐 Other VPN Collection</h2>
+<p>এই VPN-গুলোর PIN প্যাকেজ পাওয়া যাবে। মূল্য WhatsApp-এ নিশ্চিত করুন।</p>
+</div>
+<div class="grid" id="unpricedGrid"></div>
 
-  <section class="trust">
-    <article>
-      <div style="font-size:30px">🛡️</div>
-      <h3>Trusted Service</h3>
-      <p>আপনার অর্ডার ও প্রয়োজনীয় তথ্য WhatsApp-এর মাধ্যমে সরাসরি নিশ্চিত করুন।</p>
-    </article>
-    <article>
-      <div style="font-size:30px">💬</div>
-      <h3>24/7 Support</h3>
-      <p>যেকোনো প্রয়োজনে আমাদের WhatsApp সাপোর্টে যোগাযোগ করতে পারবেন।</p>
-    </article>
-    <article>
-      <div style="font-size:30px">⚡</div>
-      <h3>Easy Ordering</h3>
-      <p>VPN ও PIN প্যাকেজ নির্বাচন করে সহজেই অর্ডার পাঠান।</p>
-    </article>
-  </section>
+<section class="trust">
+<article>
+<div style="font-size:30px">🛡️</div>
+<h3>Trusted Service</h3>
+<p>আপনার অর্ডার ও প্রয়োজনীয় তথ্য WhatsApp-এর মাধ্যমে সরাসরি নিশ্চিত করুন।</p>
+</article>
+<article>
+<div style="font-size:30px">💬</div>
+<h3>24/7 Support</h3>
+<p>যেকোনো প্রয়োজনে আমাদের WhatsApp সাপোর্টে যোগাযোগ করতে পারবেন।</p>
+</article>
+<article>
+<div style="font-size:30px">⚡</div>
+<h3>Easy Ordering</h3>
+<p>VPN ও PIN প্যাকেজ নির্বাচন করে সহজেই অর্ডার পাঠান।</p>
+</article>
+</section>
 
 </main>
 
 <footer>
-  <h2>VPN Reseller Store KSA</h2>
-  <p>
-    আপনার বিশ্বস্ত VPN রিসেলার পার্টনার।<br>
-    অর্ডার, পেমেন্ট ও PIN ডেলিভারির বিস্তারিত WhatsApp-এ নিশ্চিত করা হবে।
-  </p>
-  <a class="btn green" href="https://wa.me/8801731540460" target="_blank">
-    WhatsApp Personal: 01731540460
-  </a>
-  <a class="btn gold" href="https://whatsapp.com/channel/0029VbDku7pJuyAH4bM8mf1d" target="_blank">
-    Join WhatsApp Channel
-  </a>
-  <p style="font-size:12px;margin-top:20px">
-    © 2026 VPN Reseller Store KSA. All rights reserved.
-  </p>
+<h2>VPN Reseller Store KSA</h2>
+<p>
+আপনার বিশ্বস্ত VPN রিসেলার পার্টনার।<br>
+অর্ডার, পেমেন্ট ও PIN ডেলিভারির বিস্তারিত WhatsApp-এ নিশ্চিত করা হবে।
+</p>
+<a class="btn green" href="https://wa.me/8801731540460" target="_blank">
+WhatsApp Personal: 01731540460
+</a>
+<a class="btn gold" href="https://whatsapp.com/channel/0029VbDku7pJuyAH4bM8mf1d" target="_blank">
+Join WhatsApp Channel
+</a>
+<p style="font-size:12px;margin-top:20px">
+© 2026 VPN Reseller Store KSA. All rights reserved.
+</p>
 </footer>
 
-<!-- PRODUCT DETAILS -->
 <div class="modal-bg" id="modalBg" onclick="backdropClose(event)">
-  <div class="modal">
+<div class="modal">
 
-    <button class="close" onclick="closeModal()">×</button>
+<button class="close" onclick="closeModal()">×</button>
 
-    <div class="detail-logo">
-      <img id="detailImg" src="" alt="VPN Logo">
-    </div>
+<div class="detail-logo">
+<img id="detailImg" src="" alt="VPN Logo">
+</div>
 
-    <h2 id="detailName"></h2>
-    <div class="sub">Choose Your PIN Package</div>
+<h2 id="detailName"></h2>
+<div class="sub">Choose Your PIN Package</div>
+<div class="pin-options" id="pinOptions"></div>
+<div class="price" id="detailPrice"></div>
 
-    <div class="pin-options" id="pinOptions"></div>
+<div class="field">
+<label for="yourNumber">Your Number / WhatsApp Number *</label>
+<input id="yourNumber" type="tel" placeholder="Enter your WhatsApp number" required>
+</div>
 
-    <div class="price" id="detailPrice"></div>
+<div class="field">
+<label for="resellerUsername">Your Reseller ID / Username *</label>
+<input id="resellerUsername" type="text" placeholder="Enter your Reseller ID / Username" required>
+</div>
 
-    <div class="field">
-      <label for="yourNumber">Your Number / WhatsApp Number</label>
-      <input id="yourNumber" type="tel" placeholder="Enter your WhatsApp number">
-    </div>
+<div class="modal-actions">
+<button class="btn dark" onclick="addToCart()">Add to Cart</button>
+<button class="btn green" onclick="orderNow()">Order Confirm</button>
+</div>
 
-    <div class="modal-actions">
-      <button class="btn dark" onclick="addToCart()">Add to Cart</button>
-      <button class="btn green" onclick="orderNow()">Order Confirm</button>
-    </div>
+<div class="cart-box">
+<h3>🛒 Your Cart (<span id="cartCount">0</span>)</h3>
+<div id="cartItems">Your cart is empty.</div>
+<button class="btn green" style="width:100%;margin-top:12px" onclick="checkoutCart()">
+Order Cart on WhatsApp
+</button>
+</div>
 
-    <div class="cart-box">
-      <h3>🛒 Your Cart (<span id="cartCount">0</span>)</h3>
-      <div id="cartItems">Your cart is empty.</div>
-      <button class="btn green" style="width:100%;margin-top:12px" onclick="checkoutCart()">
-        Order Cart on WhatsApp
-      </button>
-    </div>
-
-  </div>
+</div>
 </div>
 
 <script>
 
-// =====================================
-// ALL 43 VPN PRODUCTS AND LOGO FILES
-// =====================================
+// IMPORTANT:
+// All 43 logo images are loaded directly from GitHub.
+// Keep the image files in the repository's main/root folder.
+
+const LOGO_BASE =
+"https://raw.githubusercontent.com/phypesiam-hash/vpnResellerStoreKSA.online/main/";
 
 const products = [
 ["IMRAN V2RAY","1798692346433.jpg"],
@@ -511,521 +536,321 @@ const products = [
 ["GHOST V2RAY","1798692845978.jpg"]
 ];
 
-
-// =====================================
-// PRICE LIST
-// First array = BDT
-// Second array = SAR
-// PIN order: 50, 100, 150, 250, 500
-// =====================================
-
 const prices = {
-
-"Alo Plus VPN":[
- [1700,2350,3270,4670,8750],
- [50,70,97,139,262]
-],
-
-"Toofan SSH VPN":[
- [1650,2270,3170,4550,8600],
- [49,67,94,136,257]
-],
-
-"SPIDER SSH VPN":[
- [1750,2450,3400,4850,9000],
- [52,73,101,145,269]
-],
-
-"IMRAN VIP VPN":[
- [1800,2500,3450,4900,9100],
- [53,74,103,146,272]
-],
-
-"Starlink V2ray":[
- [4200,8350,11750,16850,21670],
- [125,250,351,504,648]
-],
-
-"FV V2RAY":[
- [4150,8250,11650,16700,21500],
- [124,247,348,500,643]
-],
-
-"CLOUD V2RAY VIP":[
- [4250,8450,11850,17000,21850],
- [127,253,354,509,654]
-],
-
-"SPIDER V2RAY":[
- [4300,8500,11950,17100,22000],
- [128,254,357,512,658]
-],
-
-"TOOFAN V2RAY":[
- [4100,8200,11550,16600,21350],
- [122,245,345,497,639]
-],
-
-"ALO PLUS V2RAY":[
- [4220,8380,11780,16900,21750],
- [126,250,352,506,651]
-],
-
-"IMRAN V2RAY":[
- [4280,8480,11900,17050,21950],
- [128,253,356,510,657]
-],
-
-"MSQ V2RAY OFFICIAL":[
- [4180,8300,11700,16800,21600],
- [125,248,350,503,646]
-],
-
-"Friends VIP VPN":[
- [4120,8220,11600,16650,21450],
- [123,246,347,498,642]
-],
-
-"CK TUNNEL V2RAY":[
- [4350,8550,12000,17200,22100],
- [130,256,359,515,661]
-],
-
-"SHAWON VIP":[
- [4160,8280,11680,16750,21550],
- [124,247,349,501,645]
-],
-
-"GHOST V2RAY":[
- [4240,8420,11820,16950,21800],
- [126,252,353,507,652]
-],
-
-"Rajon V2RAY":[
- [4140,8240,11620,16680,21480],
- [123,246,347,499,643]
-],
-
-"MR VIP PROXY":[
- [4260,8460,11880,17020,21900],
- [127,253,355,509,655]
-],
-
-"Toofan V2 MAX":[
- [4320,8520,11980,17150,22050],
- [129,255,358,513,660]
-],
-
-"Tamanna VIP NET":[
- [4190,8320,11720,16820,21630],
- [125,249,350,503,647]
-],
-
-"CLOUDLINK V2RAY":[
- [4290,8490,11920,17080,21980],
- [128,254,356,511,658]
-]
-
+"Alo Plus VPN":[[1700,2350,3270,4670,8750],[50,70,97,139,262]],
+"Toofan SSH VPN":[[1650,2270,3170,4550,8600],[49,67,94,136,257]],
+"SPIDER SSH VPN":[[1750,2450,3400,4850,9000],[52,73,101,145,269]],
+"IMRAN VIP VPN":[[1800,2500,3450,4900,9100],[53,74,103,146,272]],
+"Starlink V2ray":[[4200,8350,11750,16850,21670],[125,250,351,504,648]],
+"FV V2RAY":[[4150,8250,11650,16700,21500],[124,247,348,500,643]],
+"CLOUD V2RAY VIP":[[4250,8450,11850,17000,21850],[127,253,354,509,654]],
+"SPIDER V2RAY":[[4300,8500,11950,17100,22000],[128,254,357,512,658]],
+"TOOFAN V2RAY":[[4100,8200,11550,16600,21350],[122,245,345,497,639]],
+"ALO PLUS V2RAY":[[4220,8380,11780,16900,21750],[126,250,352,506,651]],
+"IMRAN V2RAY":[[4280,8480,11900,17050,21950],[128,253,356,510,657]],
+"MSQ V2RAY OFFICIAL":[[4180,8300,11700,16800,21600],[125,248,350,503,646]],
+"Friends VIP VPN":[[4120,8220,11600,16650,21450],[123,246,347,498,642]],
+"CK TUNNEL V2RAY":[[4350,8550,12000,17200,22100],[130,256,359,515,661]],
+"SHAWON VIP":[[4160,8280,11680,16750,21550],[124,247,349,501,645]],
+"GHOST V2RAY":[[4240,8420,11820,16950,21800],[126,252,353,507,652]],
+"Rajon V2RAY":[[4140,8240,11620,16680,21480],[123,246,347,499,643]],
+"MR VIP PROXY":[[4260,8460,11880,17020,21900],[127,253,355,509,655]],
+"Toofan V2 MAX":[[4320,8520,11980,17150,22050],[129,255,358,513,660]],
+"Tamanna VIP NET":[[4190,8320,11720,16820,21630],[125,249,350,503,647]],
+"CLOUDLINK V2RAY":[[4290,8490,11920,17080,21980],[128,254,356,511,658]]
 };
 
-
-// =====================================
-// WEBSITE FUNCTIONS
-// =====================================
-
-const pinAmounts = [50,100,150,250,500];
-
-let selectedProduct = null;
-let selectedPinIndex = 0;
-let cart = [];
+const pinAmounts=[50,100,150,250,500];
+let selectedProduct=null;
+let selectedPinIndex=0;
+let cart=[];
 
 function money(value){
-  const currency = document.getElementById("currency").value;
-
-  if(currency === "BDT"){
-    return "৳ " + value.toLocaleString("en-US");
-  }
-
-  return "SAR " + value.toLocaleString("en-US");
+const currency=document.getElementById("currency").value;
+return currency==="BDT"
+?"৳ "+value.toLocaleString("en-US")
+:"SAR "+value.toLocaleString("en-US");
 }
 
 function getPrice(name,index){
-  if(!prices[name]) return null;
-
-  const currencyIndex =
-    document.getElementById("currency").value === "BDT" ? 0 : 1;
-
-  return prices[name][currencyIndex][index];
+if(!prices[name])return null;
+const currencyIndex=document.getElementById("currency").value==="BDT"?0:1;
+return prices[name][currencyIndex][index];
 }
 
-
-// =====================================
-// PRODUCT DISPLAY
-// Priced VPNs first, unpriced VPNs below
-// =====================================
-
+// Create product card and load its GitHub image.
 function createProductCard(product){
+const name=product[0];
+const image=product[1];
+const hasPrice=Boolean(prices[name]);
 
-  const name = product[0];
-  const image = product[1];
-  const hasPrice = Boolean(prices[name]);
+const card=document.createElement("div");
+card.className="card";
 
-  const card = document.createElement("div");
-  card.className = "card";
+const wrap=document.createElement("div");
+wrap.className="logo-wrap";
 
-  const wrap = document.createElement("div");
-  wrap.className = "logo-wrap";
+const img=document.createElement("img");
+img.src=LOGO_BASE+encodeURIComponent(image);
+img.alt=name;
+img.loading="lazy";
 
-  const img = document.createElement("img");
-  img.src = "assets/" + image;
-  img.alt = name;
-  img.loading = "lazy";
+img.onerror=function(){
+console.error("Logo could not load:",LOGO_BASE+image);
+this.alt=name+" logo unavailable";
+this.style.display="none";
+};
 
-  img.onerror = function(){
-    this.style.display = "none";
-  };
+wrap.appendChild(img);
 
-  wrap.appendChild(img);
+const title=document.createElement("h3");
+title.textContent=name;
 
-  const title = document.createElement("h3");
-  title.textContent = name;
+const small=document.createElement("small");
+small.textContent="50 / 100 / 150 / 250 / 500 PIN";
 
-  const small = document.createElement("small");
-  small.textContent = "50 / 100 / 150 / 250 / 500 PIN";
+const priceText=document.createElement("div");
+priceText.className="card-price";
+priceText.textContent=hasPrice
+?"Starting from "+money(getPrice(name,0))
+:"Price on WhatsApp";
 
-  const priceText = document.createElement("div");
-  priceText.className = "card-price";
+const button=document.createElement("button");
+button.className="view";
+button.textContent="View Packages";
+button.onclick=function(event){
+event.stopPropagation();
+openProduct(product);
+};
 
-  if(hasPrice){
-    const firstPrice = getPrice(name,0);
-    priceText.textContent = "Starting from " + money(firstPrice);
-  }else{
-    priceText.textContent = "Price on WhatsApp";
-  }
+card.onclick=function(){openProduct(product)};
+card.append(wrap,title,small,priceText,button);
 
-  const button = document.createElement("button");
-  button.className = "view";
-  button.textContent = "View Packages";
-
-  button.onclick = function(event){
-    event.stopPropagation();
-    openProduct(product);
-  };
-
-  card.onclick = function(){
-    openProduct(product);
-  };
-
-  card.append(wrap,title,small,priceText,button);
-
-  return card;
+return card;
 }
-
 
 function renderProducts(){
+const search=document.getElementById("search").value.trim().toLowerCase();
+const pricedGrid=document.getElementById("pricedGrid");
+const unpricedGrid=document.getElementById("unpricedGrid");
 
-  const search = document.getElementById("search").value
-    .trim()
-    .toLowerCase();
+pricedGrid.innerHTML="";
+unpricedGrid.innerHTML="";
 
-  const pricedGrid = document.getElementById("pricedGrid");
-  const unpricedGrid = document.getElementById("unpricedGrid");
+const pricedProducts=products.filter(product=>
+prices[product[0]]&&product[0].toLowerCase().includes(search)
+);
 
-  pricedGrid.innerHTML = "";
-  unpricedGrid.innerHTML = "";
+const unpricedProducts=products.filter(product=>
+!prices[product[0]]&&product[0].toLowerCase().includes(search)
+);
 
-  // Show every product with a price first
-  const pricedProducts = products.filter(product =>
-    prices[product[0]] &&
-    product[0].toLowerCase().includes(search)
-  );
+pricedProducts.forEach(product=>{
+pricedGrid.appendChild(createProductCard(product));
+});
 
-  // Show products without a price underneath
-  const unpricedProducts = products.filter(product =>
-    !prices[product[0]] &&
-    product[0].toLowerCase().includes(search)
-  );
+unpricedProducts.forEach(product=>{
+unpricedGrid.appendChild(createProductCard(product));
+});
 
-  pricedProducts.forEach(product=>{
-    pricedGrid.appendChild(createProductCard(product));
-  });
+document.querySelectorAll(".group-heading")[0].style.display=
+pricedProducts.length?"":"none";
 
-  unpricedProducts.forEach(product=>{
-    unpricedGrid.appendChild(createProductCard(product));
-  });
-
-  document.querySelectorAll(".group-heading")[0].style.display =
-    pricedProducts.length ? "" : "none";
-
-  document.querySelectorAll(".group-heading")[1].style.display =
-    unpricedProducts.length ? "" : "none";
+document.querySelectorAll(".group-heading")[1].style.display=
+unpricedProducts.length?"":"none";
 }
-
-
-// =====================================
-// PRODUCT DETAILS
-// =====================================
 
 function openProduct(product){
+selectedProduct=product;
+selectedPinIndex=0;
 
-  selectedProduct = product;
-  selectedPinIndex = 0;
+document.getElementById("detailName").textContent=product[0];
 
-  document.getElementById("detailName").textContent = product[0];
-  document.getElementById("detailImg").src = "assets/" + product[1];
-  document.getElementById("yourNumber").value = "";
+const detailImg=document.getElementById("detailImg");
+detailImg.style.display="block";
+detailImg.src=LOGO_BASE+encodeURIComponent(product[1]);
+detailImg.onerror=function(){
+console.error("Detail logo could not load:",product[1]);
+this.style.display="none";
+};
 
-  const options = document.getElementById("pinOptions");
-  options.innerHTML = "";
+document.getElementById("yourNumber").value="";
+document.getElementById("resellerUsername").value="";
 
-  pinAmounts.forEach((amount,index)=>{
+const options=document.getElementById("pinOptions");
+options.innerHTML="";
 
-    const button = document.createElement("button");
+pinAmounts.forEach((amount,index)=>{
+const button=document.createElement("button");
+button.className="pin"+(index===0?" active":"");
+button.textContent=amount+" PIN";
 
-    button.className = "pin" + (index === 0 ? " active" : "");
-    button.textContent = amount + " PIN";
+button.onclick=function(){
+selectedPinIndex=index;
+document.querySelectorAll(".pin").forEach(btn=>btn.classList.remove("active"));
+button.classList.add("active");
+updateDetailPrice();
+};
 
-    button.onclick = function(){
+options.appendChild(button);
+});
 
-      selectedPinIndex = index;
-
-      document.querySelectorAll(".pin").forEach(btn=>{
-        btn.classList.remove("active");
-      });
-
-      button.classList.add("active");
-
-      updateDetailPrice();
-    };
-
-    options.appendChild(button);
-
-  });
-
-  updateDetailPrice();
-
-  document.getElementById("modalBg").classList.add("show");
+updateDetailPrice();
+document.getElementById("modalBg").classList.add("show");
 }
-
 
 function updateDetailPrice(){
+if(!selectedProduct)return;
 
-  if(!selectedProduct) return;
+const name=selectedProduct[0];
+const price=getPrice(name,selectedPinIndex);
+const pin=pinAmounts[selectedPinIndex];
 
-  const name = selectedProduct[0];
-  const price = getPrice(name,selectedPinIndex);
-  const pin = pinAmounts[selectedPinIndex];
-
-  const priceBox = document.getElementById("detailPrice");
-
-  if(price === null){
-
-    priceBox.textContent =
-      pin + " PIN — Price will be confirmed on WhatsApp";
-
-  }else{
-
-    priceBox.textContent =
-      pin + " PIN | " + money(price);
-
-  }
-
+document.getElementById("detailPrice").textContent=
+price===null
+?pin+" PIN — Price will be confirmed on WhatsApp"
+:pin+" PIN | "+money(price);
 }
 
-
 function closeModal(){
-  document.getElementById("modalBg").classList.remove("show");
+document.getElementById("modalBg").classList.remove("show");
 }
 
 function backdropClose(event){
-  if(event.target.id === "modalBg"){
-    closeModal();
-  }
+if(event.target.id==="modalBg")closeModal();
 }
 
-
-// =====================================
-// ORDER INFORMATION
-// =====================================
-
+// Both customer number and reseller username are required.
 function getCurrentOrder(){
-
-  if(!selectedProduct){
-    alert("Please select a VPN first.");
-    return null;
-  }
-
-  const number = document.getElementById("yourNumber").value.trim();
-
-  if(!number){
-    alert("Please enter your WhatsApp number.");
-    return null;
-  }
-
-  return {
-    name:selectedProduct[0],
-    pin:pinAmounts[selectedPinIndex],
-    price:getPrice(selectedProduct[0],selectedPinIndex),
-    number:number
-  };
-
+if(!selectedProduct){
+alert("Please select a VPN first.");
+return null;
 }
 
+const number=document.getElementById("yourNumber").value.trim();
+const resellerUsername=document.getElementById("resellerUsername").value.trim();
+
+if(!number){
+alert("Please enter your WhatsApp number.");
+document.getElementById("yourNumber").focus();
+return null;
+}
+
+if(!resellerUsername){
+alert("Please enter your Reseller ID / Username.");
+document.getElementById("resellerUsername").focus();
+return null;
+}
+
+return {
+name:selectedProduct[0],
+pin:pinAmounts[selectedPinIndex],
+price:getPrice(selectedProduct[0],selectedPinIndex),
+number:number,
+resellerUsername:resellerUsername
+};
+}
 
 function orderText(order){
+const priceText=order.price===null
+?"Price: Please confirm on WhatsApp"
+:"Price: "+money(order.price);
 
-  const priceText = order.price === null
-    ? "Price: Please confirm on WhatsApp"
-    : "Price: " + money(order.price);
-
-  return (
-    "Assalamu Alaikum!\n" +
-    "I want to order a VPN package.\n\n" +
-    "VPN: " + order.name + "\n" +
-    "PIN: " + order.pin + "\n" +
-    priceText + "\n" +
-    "My Number: " + order.number + "\n\n" +
-    "Please confirm my order. Thank you!"
-  );
-
+return (
+"Assalamu Alaikum!\n"+
+"I want to order a VPN package.\n\n"+
+"VPN: "+order.name+"\n"+
+"PIN: "+order.pin+"\n"+
+priceText+"\n"+
+"My Number: "+order.number+"\n"+
+"Your Reseller ID / Username: "+order.resellerUsername+"\n\n"+
+"Please confirm my order. Thank you!"
+);
 }
-
 
 function sendWhatsApp(message){
-
-  const url =
-    "https://wa.me/8801731540460?text=" +
-    encodeURIComponent(message);
-
-  window.open(url,"_blank");
-
+const url="https://wa.me/8801731540460?text="+encodeURIComponent(message);
+window.open(url,"_blank");
 }
-
 
 function orderNow(){
-
-  const order = getCurrentOrder();
-
-  if(!order) return;
-
-  sendWhatsApp(orderText(order));
-
+const order=getCurrentOrder();
+if(!order)return;
+sendWhatsApp(orderText(order));
 }
-
-
-// =====================================
-// CART
-// =====================================
 
 function addToCart(){
+const order=getCurrentOrder();
+if(!order)return;
 
-  const order = getCurrentOrder();
-
-  if(!order) return;
-
-  cart.push(order);
-
-  updateCart();
-
-  alert("Your package has been added to cart!");
-
+cart.push(order);
+updateCart();
+alert("Your package has been added to cart!");
 }
-
 
 function updateCart(){
+document.getElementById("cartCount").textContent=cart.length;
+const box=document.getElementById("cartItems");
 
-  document.getElementById("cartCount").textContent = cart.length;
-
-  const box = document.getElementById("cartItems");
-
-  if(!cart.length){
-    box.textContent = "Your cart is empty.";
-    return;
-  }
-
-  box.innerHTML = "";
-
-  cart.forEach((item,index)=>{
-
-    const row = document.createElement("div");
-    row.className = "cart-item";
-
-    const name = document.createElement("span");
-
-    name.textContent =
-      item.name + " — " + item.pin + " PIN";
-
-    const remove = document.createElement("button");
-
-    remove.className = "remove";
-    remove.textContent = "Remove";
-
-    remove.onclick = function(){
-
-      cart.splice(index,1);
-
-      updateCart();
-
-    };
-
-    row.append(name,remove);
-
-    box.appendChild(row);
-
-  });
-
+if(!cart.length){
+box.textContent="Your cart is empty.";
+return;
 }
 
+box.innerHTML="";
+
+cart.forEach((item,index)=>{
+const row=document.createElement("div");
+row.className="cart-item";
+
+const name=document.createElement("span");
+name.textContent=
+item.name+" — "+item.pin+" PIN | Username: "+item.resellerUsername;
+
+const remove=document.createElement("button");
+remove.className="remove";
+remove.textContent="Remove";
+
+remove.onclick=function(){
+cart.splice(index,1);
+updateCart();
+};
+
+row.append(name,remove);
+box.appendChild(row);
+});
+}
 
 function checkoutCart(){
-
-  if(!cart.length){
-    alert("Your cart is empty.");
-    return;
-  }
-
-  const number = document.getElementById("yourNumber").value.trim();
-
-  if(!number){
-    alert("Please enter your WhatsApp number.");
-    return;
-  }
-
-  let message =
-    "Assalamu Alaikum!\n" +
-    "I want to order these VPN packages:\n\n";
-
-  cart.forEach((item,index)=>{
-
-    const priceText = item.price === null
-      ? "Price to confirm"
-      : money(item.price);
-
-    message +=
-      (index+1) + ". " +
-      item.name + "\n" +
-      "PIN: " + item.pin + "\n" +
-      "Price: " + priceText + "\n\n";
-
-  });
-
-  message +=
-    "My Number: " + number +
-    "\n\nPlease confirm my order. Thank you!";
-
-  sendWhatsApp(message);
-
+if(!cart.length){
+alert("Your cart is empty.");
+return;
 }
 
+let message=
+"Assalamu Alaikum!\n"+
+"I want to order these VPN packages:\n\n";
 
-// =====================================
-// INITIALIZE WEBSITE
-// =====================================
+cart.forEach((item,index)=>{
+const priceText=item.price===null
+?"Price to confirm"
+:money(item.price);
+
+message+=
+(index+1)+". "+item.name+"\n"+
+"PIN: "+item.pin+"\n"+
+"Price: "+priceText+"\n"+
+"My Number: "+item.number+"\n"+
+"Your Reseller ID / Username: "+item.resellerUsername+"\n\n";
+});
+
+message+="Please confirm my order. Thank you!";
+sendWhatsApp(message);
+}
 
 renderProducts();
 updateCart();
 
 </script>
-
 </body>
 </html>
